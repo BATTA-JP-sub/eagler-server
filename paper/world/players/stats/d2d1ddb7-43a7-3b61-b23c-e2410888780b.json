@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:acacia_leaves": 3,
+      "minecraft:acacia_log": 3
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 4047,
+      "minecraft:time_since_rest": 1664,
+      "minecraft:fall_one_cm": 225,
+      "minecraft:walk_one_cm": 581,
+      "minecraft:total_world_time": 1664,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 4151,
+      "minecraft:damage_taken": 100,
+      "minecraft:sneak_time": 7,
+      "minecraft:play_time": 1664,
+      "minecraft:jump": 14,
+      "minecraft:time_since_death": 1664
+    },
+    "minecraft:picked_up": {
+      "minecraft:acacia_log": 3
+    }
+  },
+  "DataVersion": 5023
+}

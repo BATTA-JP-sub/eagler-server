@@ -1,0 +1,155 @@
+[18:41:27] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5+8-1-deb13u1-Debian; Debian null) on Linux 6.18.60+rpt-rpi-2712 (aarch64)
+[18:41:27] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-244-main@35a2d15 (2026-11-06T11:34:02Z) for Minecraft 26.3
+[18:41:27] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[18:41:28] [ServerMain/INFO]: [PluginInitializerManager] Initialized 5 plugins
+[18:41:28] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (5):
+ - AuthMe (6.0.1-b2770), ItemEdit (3.7.10), PlaceholderAPI (2.12.3), Skript (2.17.1), SoulGems (1.3)
+[18:41:34] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[18:41:34] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[18:41:34] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 889.3ms
+[18:41:38] [Worker-Main-1/INFO]: Loaded 1866 advancements
+[18:41:39] [Server thread/INFO]: Starting minecraft server version 26.3
+[18:41:39] [Server thread/INFO]: Loading properties
+[18:41:39] [Server thread/INFO]: This server is running Paper version 26.3-244-main@35a2d15 (2026-11-06T11:34:02Z) (Implementing API version 26.3.build.244-stable)
+[18:41:39] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[18:41:39] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:41:39] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:41:40] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true for all ARMv8 platforms
+[18:41:40] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[18:41:40] [Server thread/INFO]: Default game type: SURVIVAL
+[18:41:40] [Server thread/INFO]: Generating keypair
+[18:41:40] [Server thread/INFO]: Starting Minecraft server on *:25566
+[18:41:40] [Server thread/INFO]: Paper: Using libdeflate (Linux aarch64) compression from Velocity.
+[18:41:40] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux aarch64) cipher from Velocity.
+[18:41:41] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Could not load 'plugins/SoulGems-1.3.jar' in 'plugins'
+org.bukkit.plugin.UnknownDependencyException: Unknown/missing dependency plugins: [AdvancedEnchantments]. Please download and install these plugins to run 'SoulGems'.
+	at io.papermc.paper.plugin.entrypoint.strategy.modern.ModernPluginLoadingStrategy.loadProviders(ModernPluginLoadingStrategy.java:82) ~[paper-26.3.jar:26.3-244-35a2d15]
+	at io.papermc.paper.plugin.storage.SimpleProviderStorage.enter(SimpleProviderStorage.java:38) ~[paper-26.3.jar:26.3-244-35a2d15]
+	at io.papermc.paper.plugin.entrypoint.LaunchEntryPointHandler.enter(LaunchEntryPointHandler.java:39) ~[paper-26.3.jar:26.3-244-35a2d15]
+	at org.bukkit.craftbukkit.CraftServer.loadPlugins(CraftServer.java:532) ~[paper-26.3.jar:26.3-244-35a2d15]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:297) ~[paper-26.3.jar:26.3-244-35a2d15]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1249) ~[paper-26.3.jar:26.3-244-35a2d15]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:299) ~[paper-26.3.jar:26.3-244-35a2d15]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+[18:41:41] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loading 15 libraries... please wait
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/ch/jalu/injector/1.0/injector-1.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/javax/inject/javax.inject/1/javax.inject-1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/javax/annotation/javax.annotation-api/1.3.1/javax.annotation-api-1.3.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/net/ricecode/string-similarity/1.0.0/string-similarity-1.0.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/maxmind/geoip2/geoip2/4.3.0/geoip2-4.3.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/maxmind/db/maxmind-db/3.1.1/maxmind-db-3.1.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/fasterxml/jackson/core/jackson-databind/2.19.0/jackson-databind-2.19.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.0/jackson-datatype-jsr310-2.19.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/fasterxml/jackson/core/jackson-core/2.19.0/jackson-core-2.19.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/fasterxml/jackson/core/jackson-annotations/2.19.0/jackson-annotations-2.19.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/javatar/javatar/2.5/javatar-2.5.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/org/apache/commons/commons-email/1.6.0/commons-email-1.6.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/sun/mail/jakarta.mail/1.6.7/jakarta.mail-1.6.7.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/sun/activation/jakarta.activation/1.2.1/jakarta.activation-1.2.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/zaxxer/HikariCP/7.0.2/HikariCP-7.0.2.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/org/slf4j/slf4j-simple/2.0.13/slf4j-simple-2.0.13.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/ch/jalu/datasourcecolumns/0.1.2/datasourcecolumns-0.1.2.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/mysql/mysql-connector-j/9.3.0/mysql-connector-j-9.3.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/google/protobuf/protobuf-java/4.29.0/protobuf-java-4.29.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/org/mariadb/jdbc/mariadb-java-client/3.5.7/mariadb-java-client-3.5.7.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/org/postgresql/postgresql/42.7.11/postgresql-42.7.11.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/org/bouncycastle/bcprov-jdk18on/1.79/bcprov-jdk18on-1.79.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/com/warrenstrange/googleauth/1.5.0/googleauth-1.5.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/commons-codec/commons-codec/1.14/commons-codec-1.14.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/org/apache/httpcomponents/httpclient/4.5.12/httpclient-4.5.12.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/commons-logging/commons-logging/1.2/commons-logging-1.2.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/ch/jalu/configme/1.3.1/configme-1.3.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/org/yaml/snakeyaml/2.0/snakeyaml-2.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/org/bstats/bstats-bukkit/3.1.0/bstats-bukkit-3.1.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library /home/sorato/eagler-server/paper/libraries/org/bstats/bstats-base/3.1.0/bstats-base-3.1.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loading 5 libraries... please wait
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-api/5.1.1/adventure-api-5.1.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-key/5.1.1/adventure-key-5.1.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/org/jetbrains/annotations/26.1.0/annotations-26.1.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-platform-bukkit/4.4.1/adventure-platform-bukkit-4.4.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-platform-api/4.4.1/adventure-platform-api-4.4.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-text-serializer-bungeecord/4.4.1/adventure-text-serializer-bungeecord-4.4.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-nbt/4.21.0/adventure-nbt-4.21.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-text-serializer-gson-legacy-impl/4.21.0/adventure-text-serializer-gson-legacy-impl-4.21.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-text-serializer-json-legacy-impl/4.21.0/adventure-text-serializer-json-legacy-impl-4.21.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-platform-facet/4.4.1/adventure-platform-facet-4.4.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-platform-viaversion/4.4.1/adventure-platform-viaversion-4.4.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-text-minimessage/5.1.1/adventure-text-minimessage-5.1.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-text-serializer-gson/5.1.1/adventure-text-serializer-gson-5.1.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-text-serializer-json/5.1.1/adventure-text-serializer-json-5.1.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/option/1.1.0/option-1.1.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-text-serializer-commons/5.1.1/adventure-text-serializer-commons-5.1.1.jar
+[18:41:42] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /home/sorato/eagler-server/paper/libraries/net/kyori/adventure-text-serializer-legacy/5.1.1/adventure-text-serializer-legacy-5.1.1.jar
+[18:41:42] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.12.3
+[18:41:42] [Server thread/INFO]: [AuthMe] Loading server plugin AuthMe v6.0.1-b2770
+[18:41:42] [Server thread/INFO]: [Skript] Loading server plugin Skript v2.17.1
+[18:41:42] [Server thread/INFO]: [ItemEdit] Loading server plugin ItemEdit v3.7.10
+[18:41:42] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:41:42] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:41:42] [Server thread/WARN]: Whilst this makes it possible to use Velocity, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[18:41:42] [Server thread/WARN]: Please see https://docs.papermc.io/velocity/security for further information.
+[18:41:42] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:41:42] [Server thread/INFO]: Preparing level "world"
+[18:41:44] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[18:41:44] [Server thread/INFO]: Preparing spawn area: 100%
+[18:41:44] [Server thread/INFO]: Prepared spawn area in 10 ms
+[18:41:44] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[18:41:44] [Server thread/INFO]: Prepared spawn area in 0 ms
+[18:41:44] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[18:41:44] [Server thread/INFO]: Prepared spawn area in 1 ms
+[18:41:44] [Server thread/INFO]: Done preparing level "world" (1.708s)
+[18:41:44] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.3
+[18:41:45] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[18:41:45] [Server thread/INFO]: [AuthMe] Enabling AuthMe v6.0.1-b2770
+[18:41:46] [Server thread/INFO]: [AuthMe] SQLite Setup finished
+[18:41:47] [Server thread/INFO]: [AuthMe] No supported permissions system found! Permissions are disabled!
+[18:41:48] [Server thread/WARN]: [AuthMe] WARNING! The protectInventory feature requires PacketEvents! Disabling it...
+[18:41:48] [Server thread/INFO]: [AuthMe] AuthMe 6.0.1 build n.2770 successfully enabled!
+[18:41:48] [Server thread/INFO]: [Skript] Enabling Skript v2.17.1
+[18:41:51] [ForkJoinPool.commonPool-worker-1/INFO]: [Skript] A new version of Skript is available: 2.17.2 (you're currently running 2.17.1)
+[18:41:51] [ForkJoinPool.commonPool-worker-1/INFO]: Download it at: https://github.com/SkriptLang/Skript/releases/download/2.17.2/Skript-2.17.2.jar
+[18:41:55] [Server thread/INFO]: [Skript] Loaded 5998 aliases in 1672ms
+[18:41:55] [Server thread/INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[18:41:55] [Server thread/INFO]: [ItemEdit] Enabling ItemEdit v3.7.10
+[18:41:55] [Server thread/INFO]: [ItemEdit] Hooking into MiniMessageAPI see https://webui.advntr.dev/
+[18:41:55] [Server thread/INFO]: [ItemEdit] Selected Storage Type: YAML
+[18:41:55] [Server thread/INFO]: [ItemEdit] Unable to hook into Vault
+[18:41:55] [Server thread/INFO]: [ItemEdit] Hooking into PlaceHolderAPI
+[18:41:55] [Server thread/INFO]: [ItemEdit] placeholders:
+[18:41:55] [Server thread/INFO]: [ItemEdit]   %itemedit_amount_<{itemid}>_[{slot}]_[{player}]%
+[18:41:55] [Server thread/INFO]: [ItemEdit]     shows how many itemid player has on slot
+[18:41:55] [Server thread/INFO]: [ItemEdit]     <{itemid}> for item id on serveritem
+[18:41:55] [Server thread/INFO]: [ItemEdit]     [{slot}] for the slot where the item should be counted, by default inventory
+[18:41:55] [Server thread/INFO]: [ItemEdit]       Values: inventory (include offhand), equip (include offhand), inventoryandequip (include offhand), hand, offhand, head, chest, legs, feet
+[18:41:55] [Server thread/INFO]: [ItemEdit]     [{player}] for the player, by default self
+[18:41:55] [Server thread/INFO]: [ItemEdit]     example: %itemedit_amount_{my_item_id}_{hand}%
+[18:41:55] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: itemedit [1.0]
+[18:41:55] [Server thread/INFO]: [ItemEdit] # Enabled (took 229 ms)
+[18:41:56] [Server thread/INFO]: [spark] Starting background profiler...
+[18:41:58] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[18:41:58] [Server thread/INFO]: 0 placeholder hook(s) registered!
+[18:41:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:41:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[18:41:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[18:41:59] [Server thread/INFO]: Running delayed init tasks
+[18:41:59] [Craft Scheduler Thread - 2 - AuthMe/INFO]: [AuthMe] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[18:41:59] [Craft Scheduler Thread - 2 - AuthMe/WARN]: [AuthMe] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[18:41:59] [Craft Scheduler Thread - 2 - AuthMe/INFO]: [AuthMe] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[18:41:59] [Craft Scheduler Thread - 2 - AuthMe/WARN]: [AuthMe] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (そのようなファイルやディレクトリはありません)
+[18:41:59] [Server thread/INFO]: [Skript] Loading variables...
+[18:41:59] [Server thread/INFO]: [Skript] Loaded 0 variables in 0.0 seconds
+[18:41:59] [Server thread/INFO]: [Skript] All scripts loaded without errors.
+[18:41:59] [Server thread/INFO]: [Skript]     No scripts were found, maybe you should write some ;)
+[18:41:59] [Server thread/INFO]: [Skript] Finished loading.
+[18:41:59] [Server thread/INFO]: Done (33.375s)! For help, type "help"
+[18:41:59] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 33 builds behind ***
+[18:41:59] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
+[18:41:59] [Craft Scheduler Thread - 1 - ItemEdit/INFO]: [ItemEdit] NEW UPDATE (3.7.10 -> 4.0.0) available at https://modrinth.com/plugin/itemedit/version/latest
